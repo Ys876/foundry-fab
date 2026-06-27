@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background: #0f1117;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  /* Thin scrollbars throughout */
+  ::-webkit-scrollbar { width: 4px; height: 4px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: #334155; border-radius: 2px; }
+}
+
+@layer utilities {
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+}

@@ -1,0 +1,202 @@
+[
+  {
+    "id": "E-01",
+    "name": "DUV Lithography Scanner Alpha",
+    "type": "lithography",
+    "health_score": 0.92,
+    "calibration_date": "2026-06-25",
+    "process_steps": ["lithography"],
+    "location": "Bay-A",
+    "wafers_processed": 48320
+  },
+  {
+    "id": "E-02",
+    "name": "EUV Lithography Scanner",
+    "type": "lithography",
+    "health_score": 0.85,
+    "calibration_date": "2026-06-24",
+    "process_steps": ["lithography"],
+    "location": "Bay-A",
+    "wafers_processed": 31540
+  },
+  {
+    "id": "E-03",
+    "name": "Plasma Etch Chamber Alpha",
+    "type": "etch",
+    "health_score": 0.78,
+    "calibration_date": "2026-06-10",
+    "process_steps": ["etch"],
+    "location": "Bay-B",
+    "wafers_processed": 62100
+  },
+  {
+    "id": "E-04",
+    "name": "Reactive Ion Etcher Beta",
+    "type": "etch",
+    "health_score": 0.88,
+    "calibration_date": "2026-06-26",
+    "process_steps": ["etch", "strip"],
+    "location": "Bay-B",
+    "wafers_processed": 55800
+  },
+  {
+    "id": "E-05",
+    "name": "LPCVD Furnace Alpha",
+    "type": "cvd",
+    "health_score": 0.71,
+    "calibration_date": "2026-06-22",
+    "process_steps": ["cvd"],
+    "location": "Bay-C",
+    "wafers_processed": 78900
+  },
+  {
+    "id": "E-06",
+    "name": "PECVD Chamber Beta",
+    "type": "cvd",
+    "health_score": 0.94,
+    "calibration_date": "2026-06-27",
+    "process_steps": ["cvd"],
+    "location": "Bay-C",
+    "wafers_processed": 41200
+  },
+  {
+    "id": "E-07",
+    "name": "PVD Sputter Tool Alpha",
+    "type": "pvd",
+    "health_score": 0.43,
+    "calibration_date": "2026-06-26",
+    "process_steps": ["pvd"],
+    "location": "Bay-D",
+    "wafers_processed": 29300
+  },
+  {
+    "id": "E-08",
+    "name": "Electron Beam Evaporator",
+    "type": "pvd",
+    "health_score": 0.76,
+    "calibration_date": "2026-06-23",
+    "process_steps": ["pvd"],
+    "location": "Bay-D",
+    "wafers_processed": 18700
+  },
+  {
+    "id": "E-09",
+    "name": "CMP Polisher Alpha",
+    "type": "cmp",
+    "health_score": 0.82,
+    "calibration_date": "2026-06-12",
+    "process_steps": ["cmp"],
+    "location": "Bay-E",
+    "wafers_processed": 93400
+  },
+  {
+    "id": "E-10",
+    "name": "CMP Polisher Beta",
+    "type": "cmp",
+    "health_score": 0.90,
+    "calibration_date": "2026-06-25",
+    "process_steps": ["cmp"],
+    "location": "Bay-E",
+    "wafers_processed": 88600
+  },
+  {
+    "id": "E-11",
+    "name": "Medium-Energy Ion Implanter",
+    "type": "implant",
+    "health_score": 0.67,
+    "calibration_date": "2026-06-21",
+    "process_steps": ["implant"],
+    "location": "Bay-F",
+    "wafers_processed": 71200
+  },
+  {
+    "id": "E-12",
+    "name": "High-Energy Ion Implanter",
+    "type": "implant",
+    "health_score": 0.38,
+    "calibration_date": "2026-06-24",
+    "process_steps": ["implant"],
+    "location": "Bay-F",
+    "wafers_processed": 34500
+  },
+  {
+    "id": "E-13",
+    "name": "Diffusion Furnace Alpha",
+    "type": "diffusion",
+    "health_score": 0.88,
+    "calibration_date": "2026-06-20",
+    "process_steps": ["diffusion", "anneal"],
+    "location": "Bay-G",
+    "wafers_processed": 102300
+  },
+  {
+    "id": "E-14",
+    "name": "Rapid Thermal Processor",
+    "type": "diffusion",
+    "health_score": 0.72,
+    "calibration_date": "2026-06-08",
+    "process_steps": ["diffusion", "anneal"],
+    "location": "Bay-G",
+    "wafers_processed": 67800
+  },
+  {
+    "id": "E-15",
+    "name": "CD-SEM Metrology System",
+    "type": "metrology",
+    "health_score": 0.95,
+    "calibration_date": "2026-06-26",
+    "process_steps": ["metrology"],
+    "location": "Bay-H",
+    "wafers_processed": 124500
+  },
+  {
+    "id": "E-16",
+    "name": "Overlay Metrology Tool",
+    "type": "metrology",
+    "health_score": 0.89,
+    "calibration_date": "2026-06-25",
+    "process_steps": ["metrology"],
+    "location": "Bay-H",
+    "wafers_processed": 118200
+  },
+  {
+    "id": "E-17",
+    "name": "Brightfield Inspection System",
+    "type": "inspection",
+    "health_score": 0.77,
+    "calibration_date": "2026-06-15",
+    "process_steps": ["inspection"],
+    "location": "Bay-I",
+    "wafers_processed": 86700
+  },
+  {
+    "id": "E-18",
+    "name": "Defect Review SEM",
+    "type": "inspection",
+    "health_score": 0.46,
+    "calibration_date": "2026-06-22",
+    "process_steps": ["inspection"],
+    "location": "Bay-I",
+    "wafers_processed": 43100
+  },
+  {
+    "id": "E-19",
+    "name": "Wet Clean Station Alpha",
+    "type": "cleaning",
+    "health_score": 0.83,
+    "calibration_date": "2026-06-26",
+    "process_steps": ["cleaning", "strip"],
+    "location": "Bay-J",
+    "wafers_processed": 156800
+  },
+  {
+    "id": "E-20",
+    "name": "Batch Clean System Beta",
+    "type": "cleaning",
+    "health_score": 0.91,
+    "calibration_date": "2026-06-05",
+    "process_steps": ["cleaning"],
+    "location": "Bay-J",
+    "wafers_processed": 143200
+  }
+]
